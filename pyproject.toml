@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "SegFormer3D for brain tumour segmentation that tolerates missing MRI sequences"
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = ["torch>=2.2", "monai>=1.3", "numpy", "scipy", "nibabel", "matplotlib"]
+dependencies = ["torch>=2.2,<2.12", "monai>=1.3", "numpy", "scipy", "nibabel", "matplotlib"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
