@@ -1,0 +1,33 @@
+# Datasets, checkpoints and archives are never committed
+/Brats2017/
+/BraTS2021_Training_Data*
+/data_cache/
+/runs/
+*.nii
+*.nii.gz
+*.tar
+*.zip
+*.pth
+*.pt
+
+# Course hand-ins, the reference paper and superseded prototypes (kept locally)
+/project_new/
+/final_project/
+/1/
+*.pdf
+/brats_dataset.py
+/segFormer3D.py
+/train.py
+/visualize.py
+/test_brats.ipynb
+
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+/runs_*.log
+
+# The one checkpoint that is shipped
+!/weights/robust.pt
